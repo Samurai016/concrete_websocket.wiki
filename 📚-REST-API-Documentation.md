@@ -4,7 +4,7 @@ Take control of your WebSocket servers effortlessly with the Concrete Websocket 
 
 Level up your WebSocket infrastructure and unlock new possibilities. Let the Concrete Websocket REST API empower your development journey!
 
-## Endpoints
+## 🌐 Endpoints
 
 ### ![GET](https://img.shields.io/static/v1?label=%20&message=GET&color=187bdf&style=flat-square) /concrete_websocket/api
 
@@ -153,7 +153,7 @@ Level up your WebSocket infrastructure and unlock new possibilities. Let the Con
     - Content-Type: application/json
     - [Schema 🔗](#error)
 
-## Schemas
+## 🧩 Schemas
 
 ### Server
 
