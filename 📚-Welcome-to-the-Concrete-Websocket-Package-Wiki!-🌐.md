@@ -1,5 +1,3 @@
-## 📚 Welcome to the Concrete Websocket Package Wiki! 🌐
-
 🔍 **Explore, Learn, and Empower!** 💪🚀
 
 This Wiki is your go-to resource for all things Concrete Websocket. 🎁🔒
