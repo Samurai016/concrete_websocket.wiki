@@ -4,6 +4,8 @@ Take control of your WebSocket servers effortlessly with the Concrete Websocket 
 
 Level up your WebSocket infrastructure and unlock new possibilities. Let the Concrete Websocket REST API empower your development journey!
 
+📚🔨 This wiki is crafted from the API [Swagger documentation](https://github.com/Samurai016/concrete_websocket/blob/master/docs/api.yaml)
+
 ## 🌐 Endpoints
 
 ### ![GET](https://img.shields.io/static/v1?label=%20&message=GET&color=187bdf&style=flat-square) /concrete_websocket/api
