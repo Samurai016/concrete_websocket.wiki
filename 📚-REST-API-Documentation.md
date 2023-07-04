@@ -8,16 +8,16 @@ Level up your WebSocket infrastructure and unlock new possibilities. Let the Con
 
 ### ![GET](https://img.shields.io/static/v1?label=%20&message=GET&color=187bdf&style=flat-square) /concrete_websocket/api
 
-##### Summary:
+**Summary:**
 
 📋 Retrieve all servers
 
-##### Parameters
+**Parameters:**
 
 - `pwd` (query, optional): 🔒 Password for authentication (mandatory if `X-Websocket-Password` is not set).
 - `X-Websocket-Password` (header, optional): 🔒 Password for authentication (mandatory if `pwd` is not set).
 
-##### Responses
+**Responses:**
 
 - `200`: ✅ Request success
   - Content-Type: application/json
@@ -46,17 +46,17 @@ Level up your WebSocket infrastructure and unlock new possibilities. Let the Con
 
 ### ![GET](https://img.shields.io/static/v1?label=%20&message=GET&color=187bdf&style=flat-square) /concrete_websocket/api/{id}
 
-##### Summary:
+**Summary:**
 
 🔍 Retrieve the server the specified ID (status included)
 
-##### Parameters
+**Parameters:**
 
 - `id` (path, required): 🆔 The ID of the server.
 - `pwd` (query, optional): 🔒 Password for authentication (mandatory if `X-Websocket-Password` is not set).
 - `X-Websocket-Password` (header, optional): 🔒 Password for authentication (mandatory if `pwd` is not set).
 
-##### Responses
+**Responses:**
 
 - `200`: ✅ Request success
   - Content-Type: application/json
@@ -73,17 +73,17 @@ Level up your WebSocket infrastructure and unlock new possibilities. Let the Con
 
 ### ![GET](https://img.shields.io/static/v1?label=%20&message=GET&color=187bdf&style=flat-square) /concrete_websocket/api/start/{id}
 
-##### Summary:
+**Summary:**
 
 🚀 Start the server with the specified ID
 
-##### Parameters
+**Parameters:**
 
 - `id` (path, required): 🆔 The ID of the server.
 - `pwd` (query, optional): 🔒 Password for authentication (mandatory if `X-Websocket-Password` is not set).
 - `X-Websocket-Password` (header, optional): 🔒 Password for authentication (mandatory if `pwd` is not set).
 
-##### Responses
+**Responses:**
 
 - `200`: ✅ Request success
   - Content-Type: application/json
@@ -100,17 +100,17 @@ Level up your WebSocket infrastructure and unlock new possibilities. Let the Con
 
 ### ![GET](https://img.shields.io/static/v1?label=%20&message=GET&color=187bdf&style=flat-square) /concrete_websocket/api/stop/{id}
 
-##### Summary:
+**Summary:**
 
 ⛔ Stop the server with the specified id
 
-##### Parameters
+**Parameters:**
 
 - `id` (path, required): 🆔 The ID of the server.
 - `pwd` (query, optional): 🔒 Password for authentication (mandatory if `X-Websocket-Password` is not set).
 - `X-Websocket-Password` (header, optional): 🔒 Password for authentication (mandatory if `pwd` is not set).
 
-##### Responses
+**Responses:**
 
 - `200`: ✅ Request success
   - Content-Type: application/json
@@ -128,17 +128,17 @@ Level up your WebSocket infrastructure and unlock new possibilities. Let the Con
 
 ### ![GET](https://img.shields.io/static/v1?label=%20&message=GET&color=187bdf&style=flat-square) /concrete_websocket/api/restart/{id}
 
-##### Summary:
+**Summary:**
 
 🔄 Restart the server with the specified id
 
-##### Parameters
+**Parameters:**
 
 - `id` (path, required): 🆔 The ID of the server.
 - `pwd` (query, optional): 🔒 Password for authentication (mandatory if `X-Websocket-Password` is not set).
 - `X-Websocket-Password` (header, optional): 🔒 Password for authentication (mandatory if `pwd` is not set).
 
-##### Responses
+**Responses:**
 
 - `200`: ✅ Request success
   - Content-Type: application/json
