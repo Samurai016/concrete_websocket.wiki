@@ -1,8 +1,8 @@
-Take control of your WebSocket servers effortlessly with the Concrete Websocket REST API. Here's what you can do:   
+Take control of your WebSocket servers effortlessly with the Concrete WebSocket REST API. Here's what you can do:   
 * ✨ **Start/Stop/Restart servers**  
 * 📊 **Check server status**
 
-Level up your WebSocket infrastructure and unlock new possibilities. Let the Concrete Websocket REST API empower your development journey!
+Level up your WebSocket infrastructure and unlock new possibilities. Let the Concrete WebSocket REST API empower your development journey!
 
 📚🔨 This wiki is crafted from the API [Swagger documentation](https://github.com/Samurai016/concrete_websocket/blob/master/docs/api.yaml)
 
@@ -16,8 +16,8 @@ Level up your WebSocket infrastructure and unlock new possibilities. Let the Con
 
 **Parameters:**
 
-- `pwd` (query, optional): 🔒 Password for authentication (mandatory if `X-Websocket-Password` is not set).
-- `X-Websocket-Password` (header, optional): 🔒 Password for authentication (mandatory if `pwd` is not set).
+- `pwd` (query, optional): 🔒 Password for authentication (mandatory if `X-WebSocket-Password` is not set).
+- `X-WebSocket-Password` (header, optional): 🔒 Password for authentication (mandatory if `pwd` is not set).
 
 **Responses:**
 
@@ -31,7 +31,7 @@ Level up your WebSocket infrastructure and unlock new possibilities. Let the Con
             "id": 1,
             "port": 8080,
             "pid": 23849,
-            "class": "/to/application/websocket/ExampleWebsocketServer.php",
+            "class": "/to/application/websocket/ExampleSocketServer.php",
             "status": "off"
         }
     ]
@@ -55,8 +55,8 @@ Level up your WebSocket infrastructure and unlock new possibilities. Let the Con
 **Parameters:**
 
 - `id` (path, required): 🆔 The ID of the server.
-- `pwd` (query, optional): 🔒 Password for authentication (mandatory if `X-Websocket-Password` is not set).
-- `X-Websocket-Password` (header, optional): 🔒 Password for authentication (mandatory if `pwd` is not set).
+- `pwd` (query, optional): 🔒 Password for authentication (mandatory if `X-WebSocket-Password` is not set).
+- `X-WebSocket-Password` (header, optional): 🔒 Password for authentication (mandatory if `pwd` is not set).
 
 **Responses:**
 
@@ -82,8 +82,8 @@ Level up your WebSocket infrastructure and unlock new possibilities. Let the Con
 **Parameters:**
 
 - `id` (path, required): 🆔 The ID of the server.
-- `pwd` (query, optional): 🔒 Password for authentication (mandatory if `X-Websocket-Password` is not set).
-- `X-Websocket-Password` (header, optional): 🔒 Password for authentication (mandatory if `pwd` is not set).
+- `pwd` (query, optional): 🔒 Password for authentication (mandatory if `X-WebSocket-Password` is not set).
+- `X-WebSocket-Password` (header, optional): 🔒 Password for authentication (mandatory if `pwd` is not set).
 
 **Responses:**
 
@@ -109,8 +109,8 @@ Level up your WebSocket infrastructure and unlock new possibilities. Let the Con
 **Parameters:**
 
 - `id` (path, required): 🆔 The ID of the server.
-- `pwd` (query, optional): 🔒 Password for authentication (mandatory if `X-Websocket-Password` is not set).
-- `X-Websocket-Password` (header, optional): 🔒 Password for authentication (mandatory if `pwd` is not set).
+- `pwd` (query, optional): 🔒 Password for authentication (mandatory if `X-WebSocket-Password` is not set).
+- `X-WebSocket-Password` (header, optional): 🔒 Password for authentication (mandatory if `pwd` is not set).
 
 **Responses:**
 
@@ -137,8 +137,8 @@ Level up your WebSocket infrastructure and unlock new possibilities. Let the Con
 **Parameters:**
 
 - `id` (path, required): 🆔 The ID of the server.
-- `pwd` (query, optional): 🔒 Password for authentication (mandatory if `X-Websocket-Password` is not set).
-- `X-Websocket-Password` (header, optional): 🔒 Password for authentication (mandatory if `pwd` is not set).
+- `pwd` (query, optional): 🔒 Password for authentication (mandatory if `X-WebSocket-Password` is not set).
+- `X-WebSocket-Password` (header, optional): 🔒 Password for authentication (mandatory if `pwd` is not set).
 
 **Responses:**
 
@@ -172,7 +172,7 @@ Level up your WebSocket infrastructure and unlock new possibilities. Let the Con
     "id": 1,
     "port": 8080,
     "pid": 23849,
-    "class": "/to/application/websocket/ExampleWebsocketServer.php",
+    "class": "/to/application/websocket/ExampleSocketServer.php",
     "status": "off"
 }
 ```
